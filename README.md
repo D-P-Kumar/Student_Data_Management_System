@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Smart Student Management System 🎓
 
 A professional, full-stack web application built with Django and MySQL for managing student records. The system features a modern, responsive, SaaS-like dashboard interface with CRUD operations, authentication, and analytics.
@@ -148,3 +149,7 @@ student_management/
     ├── css/style.css          # Custom styling
     └── js/                    # Scripts
 ```
+=======
+# Student_Data_Management_System
+Smart Student Management System built using Django and MySQL. The application provides a secure authentication system and a modern dashboard to manage student records with full CRUD functionality.
+>>>>>>> 89567c3fd2a5f10866d2d50a68ad3c4919f2c7de
